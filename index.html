@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAFÉ MORI | 森のしずくを、一杯に。</title>
+  <meta name="description" content="森の中の静かな喫茶、CAFÉ MORI。自家焙煎のコーヒーと手づくりの焼き菓子をご用意しています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo" data-scroll>
+        <span class="nav__logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M16 3 C9 11 7 17 9 22 C11 27 21 27 23 22 C25 17 23 11 16 3 Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 9 V28" stroke="currentColor" stroke-width="1.2"/></svg>
+        </span>
+        CAFÉ MORI
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu">
+        <ul>
+          <li><a href="#top" data-scroll>Home</a></li>
+          <li><a href="#menu" data-scroll>Menu</a></li>
+          <li><a href="#access" data-scroll>Access</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ヒーローセクション -->
+    <section class="hero" id="top">
+      <div class="hero__light" aria-hidden="true"></div>
+      <svg class="hero__trees" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 400 V260 L40 180 L80 250 L120 140 L170 240 L210 170 L250 260 L300 120 L350 230 L390 160 L440 250 L480 190 L530 270 L580 130 L630 240 L670 180 L720 260 L770 150 L820 250 L860 200 L910 270 L960 140 L1010 240 L1050 170 L1100 260 L1150 120 L1200 230 L1240 180 L1290 260 L1340 150 L1390 240 L1440 190 V400 Z" fill="#24382c" opacity="0.55"/>
+        <path d="M0 400 V320 L50 250 L100 310 L150 220 L200 300 L260 230 L310 320 L360 240 L420 310 L470 210 L520 300 L580 250 L640 330 L690 230 L750 310 L800 260 L860 330 L920 220 L980 310 L1030 250 L1090 320 L1150 230 L1210 310 L1260 260 L1320 330 L1380 240 L1440 300 V400 Z" fill="#1a2a20"/>
+      </svg>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow">Coffee &amp; Bake — since 2026</p>
+        <h1 class="hero__title">
+          <span class="hero__title-en">CAFÉ MORI</span>
+          <span class="hero__title-ja">森のしずくを、一杯に。</span>
+        </h1>
+        <p class="hero__lead">木々のあいだを抜ける風のように、<br>ゆっくりと淹れた一杯をどうぞ。</p>
+        <a href="#menu" class="btn" data-scroll>メニューを見る</a>
+      </div>
+
+      <div class="hero__cup" aria-hidden="true">
+        <div class="steam"><span></span><span></span><span></span></div>
+        <svg viewBox="0 0 120 90">
+          <path d="M14 20 H90 V52 C90 70 76 82 52 82 C28 82 14 70 14 52 Z" fill="#f4efe6"/>
+          <path d="M90 30 C108 30 108 56 88 56" fill="none" stroke="#f4efe6" stroke-width="6"/>
+          <ellipse cx="52" cy="20" rx="38" ry="6" fill="#4a3226"/>
+        </svg>
+      </div>
+
+      <a href="#menu" class="hero__scroll" data-scroll>Scroll</a>
+    </section>
+
+
+    <!-- メニュー紹介 -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__label">Menu</p>
+          <h2 class="section__title">お品書き</h2>
+        </div>
+
+        <h3 class="menu__category reveal">Coffee</h3>
+        <div class="menu__grid">
+          <article class="card reveal">
+            <div class="card__icon card__icon--dark" aria-hidden="true"></div>
+            <h4 class="card__name">森のブレンド<span>Mori Blend</span></h4>
+            <p class="card__desc">深煎りの豆を合わせた、店の看板。ビターチョコのようなコクがあります。</p>
+            <p class="card__price">¥580</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon card__icon--light" aria-hidden="true"></div>
+            <h4 class="card__name">木漏れ日エチオピア<span>Single Origin</span></h4>
+            <p class="card__desc">浅煎りで、花のような香りと柑橘の酸味が広がる一杯です。</p>
+            <p class="card__price">¥680</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon card__icon--milk" aria-hidden="true"></div>
+            <h4 class="card__name">苔むすカフェラテ<span>Café Latte</span></h4>
+            <p class="card__desc">エスプレッソにやわらかなミルクを重ねました。ほうじ茶ラテも選べます。</p>
+            <p class="card__price">¥650</p>
+          </article>
+        </div>
+
+        <h3 class="menu__category reveal">Sweets</h3>
+        <div class="menu__grid">
+          <article class="card reveal">
+            <div class="card__icon card__icon--cake" aria-hidden="true"></div>
+            <h4 class="card__name">切り株のバスクチーズケーキ<span>Basque Cheesecake</span></h4>
+            <p class="card__desc">表面はこんがり、中はとろり。深煎りのコーヒーとよく合います。</p>
+            <p class="card__price">¥620</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon card__icon--berry" aria-hidden="true"></div>
+            <h4 class="card__name">森の実のタルト<span>Berry Tart</span></h4>
+            <p class="card__desc">季節のベリーをたっぷりのせた、甘酸っぱいタルトです。</p>
+            <p class="card__price">¥680</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon card__icon--cookie" aria-hidden="true"></div>
+            <h4 class="card__name">どんぐりクッキー<span>Acorn Cookies</span></h4>
+            <p class="card__desc">くるみとアーモンドを練り込んだ、ほろほろの焼き菓子。持ち帰りもできます。</p>
+            <p class="card__price">¥380</p>
+          </article>
+        </div>
+        <p class="menu__note reveal">※ 価格はすべて税込です。</p>
+      </div>
+    </section>
+
+    <!-- アクセス情報 -->
+    <section class="access section" id="access">
+      <div class="container access__inner">
+        <div class="access__info reveal">
+          <p class="section__label">Access</p>
+          <h2 class="section__title">森への道しるべ</h2>
+          <dl class="access__list">
+            <div><dt>住所</dt><dd>〒000-0000<br>東京都森野市こもれび町 1-2-3</dd></div>
+            <div><dt>アクセス</dt><dd>森野駅 北口から徒歩5分</dd></div>
+            <div><dt>営業時間</dt><dd>8:00 – 19:00（L.O. 18:30）</dd></div>
+            <div><dt>定休日</dt><dd>毎週水曜日</dd></div>
+            <div><dt>電話</dt><dd>00-0000-0000</dd></div>
+          </dl>
+        </div>
+        <div class="map reveal" role="img" aria-label="森野駅の北東、こもれび公園の南の通りに面した場所にCAFÉ MORIがあることを示す簡易地図">
+          <div class="map__road map__road--h"></div>
+          <div class="map__road map__road--v"></div>
+          <div class="map__park">こもれび公園</div>
+          <div class="map__station">森野駅</div>
+          <div class="map__pin"><span>CAFÉ MORI</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__logo">CAFÉ MORI</p>
+    <p class="footer__copy">&copy; 2026 CAFÉ MORI（架空の店舗です）</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
