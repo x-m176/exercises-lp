@@ -505,6 +505,76 @@ ul { list-style: none; margin: 0; padding: 0; }
   50%      { transform: rotate(-45deg) translate(4px, -4px); }
 }
 
+/* ---------- お問い合わせ ---------- */
+.contact {
+  background:
+    radial-gradient(circle at 100% 100%, rgba(184, 149, 90, .08), transparent 40%),
+    var(--cream);
+}
+.contact__inner { max-width: 720px; }
+.form {
+  background: #fbf8f2;
+  border: 1px solid rgba(74, 50, 38, .1);
+  padding: 56px 56px 48px;
+}
+.form__field { margin-bottom: 28px; }
+.form__label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mincho);
+  color: var(--forest);
+  letter-spacing: 0.12em;
+  margin-bottom: 6px;
+}
+.form__required {
+  font-family: var(--font-body);
+  font-size: .68rem;
+  letter-spacing: 0.1em;
+  color: var(--brass);
+  border: 1px solid var(--brass);
+  padding: 0 6px;
+  line-height: 1.7;
+}
+.form__input {
+  display: block;
+  width: 100%;
+  padding: 10px 2px;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(74, 50, 38, .3);
+  border-radius: 0;
+  outline: none;
+  transition: border-color .3s ease, background .3s ease;
+  /* エラー時に入力の位置が移ったとき、欄と項目名が固定ナビに隠れないようにする */
+  scroll-margin-top: calc(var(--nav-h) + 56px);
+}
+.form__textarea { resize: vertical; min-height: 140px; line-height: 1.8; }
+.form__input:focus {
+  border-bottom-color: var(--brass);
+  background: rgba(184, 149, 90, .06);
+}
+.form__input.is-invalid { border-bottom-color: #9a4a3a; }
+.form__error {
+  min-height: 1.4em;
+  margin: 6px 0 0;
+  font-size: .8rem;
+  color: #9a4a3a;
+}
+.form__submit { text-align: center; margin-top: 12px; }
+
+/* button 要素でも .btn と同じ見た目にする */
+button.btn {
+  background: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn--dark { color: var(--forest); }
+.btn:focus-visible { outline: 2px solid var(--brass); outline-offset: 4px; }
+
 /* ---------- フッター ---------- */
 .footer {
   background: var(--forest-deep);
@@ -568,6 +638,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   .steam { left: 10px; bottom: 40px; transform: scale(.6); transform-origin: bottom left; }
   .menu__grid { grid-template-columns: 1fr; }
   .access__list div { grid-template-columns: 6em 1fr; }
+  .form { padding: 36px 24px 32px; }
 }
 
 /* 動きを減らす設定の人には、アニメーションを止める */

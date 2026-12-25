@@ -50,7 +50,7 @@ window.addEventListener("scroll", updateNav, { passive: true });
 updateNav();
 
 /* ---------- 今いるセクションのリンクに印を付ける ---------- */
-const sections = ["top", "menu", "access"].map((id) => document.getElementById(id));
+const sections = ["top", "menu", "access", "contact"].map((id) => document.getElementById(id));
 const navLinks = document.querySelectorAll(".nav__menu a");
 
 const sectionObserver = new IntersectionObserver((entries) => {
@@ -77,4 +77,50 @@ document.querySelectorAll(".reveal").forEach((el, i) => {
   // 同じ並びのカードは少しずつ遅らせて表示する
   el.style.transitionDelay = `${(i % 3) * 0.12}s`;
   revealObserver.observe(el);
+});
+
+/* ---------- お問い合わせフォームのバリデーション ---------- */
+const contactForm = document.getElementById("contactForm");
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+// 欄ごとの確認内容。問題があればエラー文を返し、なければ空文字を返す
+const rules = {
+  name: (v) => (v ? "" : "お名前を入力してください"),
+  email: (v) => {
+    if (!v) return "メールアドレスを入力してください";
+    if (!EMAIL_PATTERN.test(v)) return "メールアドレスの形式が正しくありません（例：name@example.com）";
+    return "";
+  },
+  message: (v) => (v ? "" : "お問い合わせ内容を入力してください"),
+};
+
+function validateField(input) {
+  const message = rules[input.name](input.value.trim()); // スペースだけの入力は空欄とみなす
+  document.getElementById(`${input.name}Error`).textContent = message;
+  input.classList.toggle("is-invalid", Boolean(message));
+  input.setAttribute("aria-invalid", String(Boolean(message)));
+  return !message;
+}
+
+const fields = Object.keys(rules).map((name) => contactForm.elements[name]);
+
+// 一度エラーが出た欄は、書き直すたびに確かめ直す
+fields.forEach((input) => {
+  input.addEventListener("input", () => {
+    if (input.classList.contains("is-invalid")) validateField(input);
+  });
+});
+
+contactForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  const invalid = fields.filter((input) => !validateField(input));
+  if (invalid.length > 0) {
+    invalid[0].focus();
+    return;
+  }
+
+  alert("送信しました");
+  contactForm.reset();
+  fields.forEach((input) => input.removeAttribute("aria-invalid"));
 });
