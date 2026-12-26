@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- 【書き換える】ブラウザのタブに出る名前 -->
-  <title>ここに名前 | 自己紹介</title>
+  <!-- ブラウザのタブに出る名前 -->
+  <title>山田太郎 | 自己紹介</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,35 +12,40 @@
 
     <!-- 名前と肩書き -->
     <header class="profile__header">
-      <div class="profile__avatar" aria-hidden="true"></div>
-      <!-- 【書き換える】名前 -->
-      <h1 class="profile__name">ここに名前</h1>
-      <!-- 【書き換える】肩書き -->
-      <p class="profile__role">ここに肩書き</p>
+      <!-- 人の形のアイコン -->
+      <div class="profile__avatar" aria-hidden="true">
+        <svg viewBox="0 0 120 120" fill="currentColor">
+          <circle cx="60" cy="46" r="20"/>
+          <path d="M20 120 C20 90 37 76 60 76 C83 76 100 90 100 120 Z"/>
+        </svg>
+      </div>
+      <!-- 名前 -->
+      <h1 class="profile__name">山田太郎</h1>
+      <!-- 肩書き -->
+      <p class="profile__role">正社員</p>
     </header>
 
     <!-- 自己紹介 -->
     <section class="profile__section">
       <h2 class="profile__heading">自己紹介</h2>
-      <!-- 【書き換える】自己紹介文 -->
-      <p>ここに自己紹介文を書きます。今の仕事や、これまでに取り組んできたことを、2〜3文でまとめます。</p>
+      <!-- 自己紹介文 -->
+      <p>こんにちは、初めまして。</p>
     </section>
 
     <!-- 好きなこと -->
     <section class="profile__section">
       <h2 class="profile__heading">好きなこと</h2>
-      <!-- 【書き換える】好きなこと。li の行を増やすと項目が増える -->
+      <!-- 好きなこと。li の行を増やすと項目が増える -->
       <ul class="profile__likes">
-        <li>好きなこと1</li>
-        <li>好きなこと2</li>
-        <li>好きなこと3</li>
+        <li>サウナ</li>
+        <li>読書</li>
+        <li>マラソン</li>
       </ul>
     </section>
 
     <!-- 連絡先 -->
     <section class="profile__section">
       <h2 class="profile__heading">連絡先</h2>
-      <!-- 【書き換える】メールアドレス。mailto: の後ろと、表示する文字の2か所 -->
       <p><a class="profile__link" href="mailto:name@example.com">name@example.com</a></p>
     </section>
 

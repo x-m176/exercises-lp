@@ -32,7 +32,7 @@ body {
 /* ---------- 名前と肩書き ---------- */
 .profile__header { text-align: center; }
 
-/* 画像の代わりの丸い枠 */
+/* アイコンを入れる丸い枠 */
 .profile__avatar {
   width: 120px;
   height: 120px;
@@ -40,7 +40,10 @@ body {
   border: 2px solid var(--accent);
   border-radius: 50%;
   background: #fff;
+  color: var(--accent); /* アイコンの色 */
+  overflow: hidden; /* 枠からはみ出た部分を隠す */
 }
+.profile__avatar svg { display: block; }
 
 .profile__name {
   margin: 0;
