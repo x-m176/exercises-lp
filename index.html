@@ -29,6 +29,7 @@
           <li><a href="#top" data-scroll>Home</a></li>
           <li><a href="#menu" data-scroll>Menu</a></li>
           <li><a href="#access" data-scroll>Access</a></li>
+          <li><a href="#contact" data-scroll>お問い合わせ</a></li>
         </ul>
       </nav>
     </div>
@@ -142,6 +143,40 @@
           <div class="map__station">森野駅</div>
           <div class="map__pin"><span>CAFÉ MORI</span></div>
         </div>
+      </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section class="contact section" id="contact">
+      <div class="container contact__inner">
+        <div class="section__head reveal">
+          <p class="section__label">Contact</p>
+          <h2 class="section__title">お便りをどうぞ</h2>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__field">
+            <label for="name" class="form__label">お名前<span class="form__required">必須</span></label>
+            <input type="text" id="name" name="name" class="form__input" autocomplete="name" aria-describedby="nameError">
+            <p class="form__error" id="nameError" aria-live="polite"></p>
+          </div>
+
+          <div class="form__field">
+            <label for="email" class="form__label">メールアドレス<span class="form__required">必須</span></label>
+            <input type="email" id="email" name="email" class="form__input" autocomplete="email" aria-describedby="emailError">
+            <p class="form__error" id="emailError" aria-live="polite"></p>
+          </div>
+
+          <div class="form__field">
+            <label for="message" class="form__label">お問い合わせ内容<span class="form__required">必須</span></label>
+            <textarea id="message" name="message" class="form__input form__textarea" rows="6" aria-describedby="messageError"></textarea>
+            <p class="form__error" id="messageError" aria-live="polite"></p>
+          </div>
+
+          <div class="form__submit">
+            <button type="submit" class="btn btn--dark">送信する</button>
+          </div>
+        </form>
       </div>
     </section>
   </main>
