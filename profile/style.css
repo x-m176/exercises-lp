@@ -1,0 +1,84 @@
+/* =========================================
+   自己紹介ページ — style.css
+   ========================================= */
+
+:root {
+  --bg: #f7f8f8;
+  --text: #2f3437;
+  --accent: #0f766e; /* 差し色（青緑） */
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  /* 見る人の端末に入っている書体を使う */
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+  line-height: 1.8;
+}
+
+/* 横幅は最大640px。狭い画面では左右に24pxずつ余白を残して縮む */
+.profile {
+  width: min(640px, 100% - 48px);
+  margin-inline: auto;
+  padding-block: 72px;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- 名前と肩書き ---------- */
+.profile__header { text-align: center; }
+
+/* アイコンを入れる丸い枠 */
+.profile__avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 24px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--accent); /* アイコンの色 */
+  overflow: hidden; /* 枠からはみ出た部分を隠す */
+}
+.profile__avatar svg { display: block; }
+
+.profile__name {
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.4;
+}
+
+.profile__role { margin: 4px 0 0; }
+
+/* ---------- 各項目 ---------- */
+.profile__section { margin-top: 48px; }
+.profile__section p { margin: 0; }
+
+.profile__heading {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 1.125rem;
+}
+
+.profile__likes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 32px;
+  margin: 0;
+  padding-left: 1.25em;
+}
+.profile__likes li::marker { color: var(--accent); }
+
+/* ---------- リンク ---------- */
+.profile__link {
+  color: var(--accent);
+  text-underline-offset: 4px;
+}
+.profile__link:hover { text-decoration-thickness: 2px; }
+.profile__link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
